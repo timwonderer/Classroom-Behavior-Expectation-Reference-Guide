@@ -17,9 +17,12 @@ When working in class, students are expected to do the following:
 Students **SHOULD** communicate productively by sharing ideas clearly, listening closely, asking questions, pushing for clarification, and explaining completely.
 When communicating in this class, students are expected to do the following:
 
-- 
+- All students **SHOULD** physically face and look at the speaker
+- All students **SHOULD** give undivided attention to the speaker
+- All students **MUST** have all relevant materials in front of them and nothing else
+- All students **SHOULD** try multiple metho
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTcyOTE4MjgwMl19
+eyJoaXN0b3J5IjpbMjA2NTUxMDk1OV19
 -->
