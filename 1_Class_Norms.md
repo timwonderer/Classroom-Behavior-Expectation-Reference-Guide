@@ -34,11 +34,11 @@ When participating in class, students are expected to do the following:
 - All students **SHOULD** encourage their peers to share ideas.
 
 >[!IMPORTANT]
->Students **MUST NOT** force anyone t
+>Students **MUST NOT** force anyone to participate if they do not feel comfortable. Students **SHOULD** report any instances of peer pressure that is unjustified.
 
 
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTg2MjE4MTY1OSwxMTk5NDkwMzcxXX0=
+eyJoaXN0b3J5IjpbMTM4NDQ4ODQ2NywxMTk5NDkwMzcxXX0=
 -->
