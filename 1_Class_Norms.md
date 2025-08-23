@@ -23,12 +23,17 @@ When communicating in this class, students are expected to do the following:
 - All students **SHOULD** try multiple methods of communication to share ideas effectively
 
 ## 1.3 Take Risks
+> [!WARNING] 
+> If there is a conflict between the class norms with school, district, state, and/or federal rule, students **MUST** follow the the rules from higher authorities.
 Students **SHOULD** take academic risks by offering ideas before they are sure and encourage their peers to do the same. 
 When participating in class, students are expected to do the following:
 
--All students **SHOULD** 
+- All students **SHOULD** try a new way of doing something.
+- All students **MUST** make sure the group feels comfortable and ready to contribute
+- All students **SHOULD** encourage their peers to share ideas.
+
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0Njg5MDk5NzksMTE5OTQ5MDM3MV19
+eyJoaXN0b3J5IjpbLTc2MTQxODQxMSwxMTk5NDkwMzcxXX0=
 -->
