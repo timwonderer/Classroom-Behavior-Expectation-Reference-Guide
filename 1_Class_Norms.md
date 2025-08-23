@@ -1,7 +1,7 @@
 # 1. Class Norms
 
 To make sure we create an environment that is welcoming to everyone, students **SHOULD** follow these class norms at all times. 
-> [! IMPORTANT] 
+> [!IMPORTANT] 
 > If there is a conflict between the class norms with school, district, state, and/or federal rule, students **MUST** follow the the rules from higher authorities.
 
 ---
@@ -15,5 +15,5 @@ When working in class, students are expected to do the following:
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTI2OTgyOTkwMV19
+eyJoaXN0b3J5IjpbMTc5NDM2MDM0NV19
 -->
