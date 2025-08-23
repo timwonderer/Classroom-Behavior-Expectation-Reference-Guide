@@ -11,9 +11,9 @@ When working in class, students are expected to do the following:
 
  - All members of the group should remain 100% engaged throughout the entire process. No member should be left behind.
  - Put away all unrelated work or task from work area to reduce distractions. No personal technology use while group work is going on.
- - 
+ - All members must committ to improving their own work as well as the collective work as a whole.
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTc5NDM2MDM0NV19
+eyJoaXN0b3J5IjpbMjM5MTE2MDM0XX0=
 -->
