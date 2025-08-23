@@ -24,7 +24,8 @@ When communicating in this class, students are expected to do the following:
 
 ## 1.3 Take Risks
 > [!WARNING] 
-> If there is a conflict between the class norms with school, district, state, and/or federal rule, students **MUST** follow the the rules from higher authorities.
+> Risk here is defined as academic risk that will not cause bodily injuries. Students **MUST** refrain from behaviors that put themselves and others in danger.
+> 
 Students **SHOULD** take academic risks by offering ideas before they are sure and encourage their peers to do the same. 
 When participating in class, students are expected to do the following:
 
@@ -35,5 +36,5 @@ When participating in class, students are expected to do the following:
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTc2MTQxODQxMSwxMTk5NDkwMzcxXX0=
+eyJoaXN0b3J5IjpbMTQ5ODUwOTYzMSwxMTk5NDkwMzcxXX0=
 -->
