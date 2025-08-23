@@ -25,7 +25,7 @@ When communicating in this class, students are expected to do the following:
 ## 1.3 Take Risks
 > [!WARNING] 
 > Risk here is defined as academic risk that will not cause bodily injuries. Students **MUST** refrain from behaviors that put themselves and others in danger.
-> 
+
 Students **SHOULD** take academic risks by offering ideas before they are sure and encourage their peers to do the same. 
 When participating in class, students are expected to do the following:
 
@@ -33,8 +33,12 @@ When participating in class, students are expected to do the following:
 - All students **MUST** make sure the group feels comfortable and ready to contribute
 - All students **SHOULD** encourage their peers to share ideas.
 
+>[!IMPORTANT]
+>Students **MUST NOT** force anyone t
+
+
 
 	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTQ5ODUwOTYzMSwxMTk5NDkwMzcxXX0=
+eyJoaXN0b3J5IjpbMTg2MjE4MTY1OSwxMTk5NDkwMzcxXX0=
 -->
