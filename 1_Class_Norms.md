@@ -6,7 +6,9 @@ If there is a conflict between the class norms with school, district, state, and
 ---
 ## 1.1 Work Persistently
 Students **SHOULD** work persistently through challenges, especially when it is hard. 
-When working in class, students are exlected 
+When working in class, students are expected to do the following:
+>1.1.1  Students should have total group engagement where no one is left out
+	
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE1MzAzNjQ5NzNdfQ==
+eyJoaXN0b3J5IjpbNjc1NTg1NzgyXX0=
 -->
