@@ -1,0 +1,119 @@
+# BASE-CORE-001: Foundational Governance
+
+| Reference Number | Version | Effective Date | Supersedes | Authority Level |
+|------------------|---------|----------------|------------|-----------------|
+| BASE-CORE-001 | 0.1 (draft) | Not effective — pending ratification | None — initial draft; does not supersede the monolith | Foundational (draft) |
+
+## I. Purpose
+
+This document establishes the proposed foundation of the classroom governance framework: its supreme internal authority, scope, external limits, and principles for maintaining classroom documentation without changing policy through structural edits. It is a draft for maintainer review, not a ratified or effective instrument. The architectural decisions identified below are authorized drafting directions; the text implementing them remains subject to review.
+
+## II. Scope
+
+The framework primarily serves Mr. Timothy Chang's classroom operations. This document governs the framework's documents, their authorship and interpretation, and repository stewardship. It does not govern CTH's software implementation or acquire authority over independently governed downstream implementations.
+
+This drafting phase establishes no new student obligations. It does not decompose or supersede the supplied Student Behavior Expectation monolith, change its consequences or exceptions, or establish new evidence-handling or recovery procedures. Creating, committing, indexing, or publishing a draft does not ratify it.
+
+## III. Authority Level
+
+**Foundational — Tier 0.** Upon explicit ratification, BASE-CORE-001 is, by its own declaration, the supreme internal normative authority of this framework. It requires no superior internal document. All other framework documents are subordinate to it, regardless of namespace, subject, filename, or claimed tier. No other document may diminish this supremacy, create a competing supreme internal authority, or amend BASE-CORE indirectly.
+
+BASE-CORE remains subordinate to applicable external authorities. Its supremacy is internal only: it neither grants the maintainer powers beyond those authorities nor makes conflicting classroom provisions valid. The framework does not determine the precedence among external authorities; any such conflict requires appropriate review.
+
+The self-declaration above defines the proposed document's place in the framework. It does not make this unratified draft effective. The tier system and standard document format describe BASE-CORE; they are not sources of its authority.
+
+## IV. Dependencies
+
+### Governing dependencies
+
+There is no superior internal dependency. Applicable external authorities constrain the framework as stated in §III; their applicability is not created by a repository entry or citation.
+
+### Subordinate supporting references
+
+- [BASE-DOC-000: Documentation Standard](BASE-DOC-000_DOCUMENTATION_STANDARD.md), draft: conventions for expressing and maintaining documents. These conventions cannot condition or override BASE-CORE's authority.
+- [BASE-DOC-001: Canonical Documentation Index](BASE-DOC-001_DOCUMENTATION_INDEX.md), draft: document discovery and status. Registration does not confer authority or effectiveness.
+
+### Source and architectural references
+
+- [Student Behavior Expectation source PDF](../discovery/sources/chemistry-expectation-2026-2027.pdf), page 2, and [inventory S01–S02](../discovery/provision-inventory.md): source evidence for existing classroom scope, precedence wording, and terminology. These are not superior internal documents for BASE-CORE.
+- CTH `INV-CORE-000` v2.3, `SOP-DOC-000` v3.7, and `SOP-DOC-001` v3.80: architectural references only, identified in the [decision register](../discovery/foundational-decision-register.md). Neither their substantive requirements nor their normative authority is incorporated.
+
+## V. Scope and Provenance of Governance
+
+### Source-derived provisions
+
+The supplied monolith's About section states:
+
+> These rules and expectations apply to all classes taught by Mr. Chang and must be followed at all times unless the class syllabus sets a more specific rule. If there is a conflict between this document and school/district policy, you must follow the school/district policy.
+
+This quotation records existing source semantics. It does not expand the syllabus-specificity rule into an unrestricted override of framework governance, and it does not settle unresolved interactions between classroom provisions. The source's custom normative terminology and its formatting qualification remain intact; BASE-DOC-000 §VIII records their preservation requirements.
+
+### Proposed foundational governance
+
+The self-declared supremacy, four-tier architecture, independent namespace classification, documentation-only boundary, downstream independence, and temporal principles implement the maintainer's explicit architectural directions. They are new framework governance, not claims that these rules were already present in the monolith. The amendment procedure in §IX is a proposed operationalization requiring maintainer review.
+
+The discovery package is evidence and analysis. Its earlier DOM/POL naming proposal is not adopted. Its detailed domain-ownership recommendations are not ratified merely because the seven namespaces are retained.
+
+## VI. Core Principles
+
+### 1. Bounded authority
+
+Every subordinate normative requirement must identify the authority under which it is established and remain within that authority's scope. A namespace name, cross-reference, document registration, or template does not independently grant authority. Lower-tier documents cannot override higher-tier requirements; no tier can override BASE-CORE or applicable external authority.
+
+### 2. Authority tier and namespace are independent
+
+The four tiers are Foundational, Constitutional, Normative, and Informative, in descending order of internal authority. BASE, WORK, ROU, COM, ATT, DEV, and REC classify subject ownership. Being in BASE does not itself confer Foundational authority; being in another namespace does not itself impose a lower tier. BASE-CORE's express supremacy governs even if another document is assigned Foundational status. No additional Foundational document is established by this draft.
+
+### 3. Preserve existing policy semantics
+
+Structural refactoring preserves obligations, prohibitions, permissions, recommendations, outcomes, conditions, exceptions, actors, and applicable authority relationships. It also preserves the source's definitions and the distinction between formal terms and ordinary language. Editorial convenience is not authorization to strengthen, weaken, remove, or reconcile policy. An unresolved contradiction is identified for review rather than silently resolved by relocation, rewriting, or a new dependency.
+
+### 4. Single authoritative ownership
+
+An approved subject owner maintains the authoritative statement for that subject. Other documents reference it without independently redefining it. Cross-namespace dependencies convey specified information or requirements, not unbounded authority. Detailed ownership boundaries require explicit approval; this principle does not ratify the discovery package's proposed assignments.
+
+### 5. Documentation without student records
+
+The repository contains governance documentation, procedures, reference material, blank templates, prompt packages, and appropriate synthetic examples. It must not contain actual student records, identifiable incident evidence, student submissions, completed student postmortems, grades, attendance records, or classroom transaction history. This boundary applies to repository files, issues, pull requests, commit history, and any publication artifacts.
+
+REC is a namespace for documentation governing records, not a records store. Its existence does not establish collection, retention, disclosure, or disposal requirements. CTH references do not import an application, database, identity model, financial ledger, encryption scheme, or software lifecycle into this repository.
+
+### 6. Independent downstream governance
+
+Downstream implementations are governed independently. This upstream framework does not exercise governing authority over them. Any adoption or adaptation remains subject to the applicable license and external authority; this principle grants no license and selects none.
+
+### 7. Representations do not create policy
+
+An index, summary, translation, rendered page, or compiled PDF does not acquire independent normative truth by representing a canonical document. Differences require review against the governing source. This principle authorizes no publication infrastructure and does not designate the current monolith as superseded.
+
+## VII. Establishment and Effectiveness
+
+Document drafting, document establishment, and policy effectiveness are distinct events. Establishment records approval of a document as part of the framework; effectiveness identifies when specified governance or policy applies. Neither is inferred from file creation, a commit date, an index entry, a release label, or a school-year title.
+
+A later-established document may faithfully record policy already effective earlier, when that prior applicability is supported. This is distinct from newly authorizing action retroactively. Where prior effectiveness is unverified, the uncertainty remains explicit rather than assigning an invented date.
+
+Any retroactive authorization must be explicitly named and scoped within the particular governing document. That authorization identifies the action or provision, temporal reach, affected scope, and applicable limits. No repository-wide, release-wide, namespace-wide, or universal retroactive authorization is created by this framework. This draft authorizes no retroactive action.
+
+The recent athletics and restricted-pass/CTH additions remain intentional source provisions. Their exact effective dates are unresolved; neither their inclusion in the source nor this draft backdates them.
+
+## VIII. Conflicts and Reserved Decisions
+
+On identifying a conflict with a higher-authority requirement, the affected drafting or migration decision is held for review. Unaffected work may continue within its authorization. A lower document's later date or more detailed wording does not by itself resolve a conflict. Same-tier ownership and applicability disputes are recorded rather than settled by choosing a convenient statement.
+
+F07 and F19 remain known deficiencies with proposed amendments pending. This draft does not define AI-detection standards, acceptable originality evidence, recovery adjudication, postmortem requirements, evidence-request duties, or records-handling rules. It neither approves nor rejects the pending amendments.
+
+Open decisions are listed in the [foundational decision register](../discovery/foundational-decision-register.md). Informative analysis and assistant-generated proposals are not ratified policy.
+
+## IX. Amendment
+
+### Proposed approval procedure
+
+Amendment of BASE-CORE requires explicit maintainer approval of the identified revision, its authority consequences, and its applicability. The maintainer role and the durable form of the approval record are proposed in the decision register and require confirmation before ratification. No subordinate document, index edit, or implicit acceptance of a code change substitutes for that approval.
+
+An amendment identifies the affected provisions and distinguishes source-preserving clarification from new governance or policy change. It records establishment and effectiveness separately, names what it supersedes, updates the version and relevant index entry, and preserves the external-authority boundary. A change to supremacy requires an explicit amendment of BASE-CORE itself; it cannot be inferred from a changed tier label elsewhere.
+
+The amendment record contains no actual student records. No ratification, migration, or effective-date assignment is performed by this drafting exercise.
+
+### Revision history
+
+- **0.1 (draft), prepared 2026-12-07:** Initial review draft implementing the maintainer's architectural directions. Establishment: not yet approved. Effectiveness: not assigned. No monolith provision superseded; no student obligation created; F07 and F19 remain pending.

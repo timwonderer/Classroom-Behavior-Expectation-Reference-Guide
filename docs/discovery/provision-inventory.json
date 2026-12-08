@@ -1,0 +1,1817 @@
+{
+  "status": "non-normative discovery",
+  "source_sha256": "c50515c71ba1d53fab56cabbc835ba2a4c281d641210eb00b90348ee98fddeaa",
+  "unit_definition": "Source paragraph or list item; compound provisions retained together",
+  "records": [
+    {
+      "id": "S01.01",
+      "source_page": "2",
+      "source_section": "About this document",
+      "original_wording": "This document explains the routines and expectations for Mr. Chang’s class. These rules and expectations apply to all classes taught by Mr. Chang and must be followed at all times unless the class syllabus sets a more specific rule. If there is a conflict between this document and school/district policy, you must follow the school/district policy.",
+      "classification": "Scope and authority; plain-language obligation and exceptions",
+      "actors": "All classes taught by Mr. Chang; students and teacher",
+      "conditions_and_exceptions_context": "Class syllabus may set a more specific rule; school/district policy controls conflicts.",
+      "consequences_context": "No standalone sanction here.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume scope and precedence.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.01",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "In this document, there are certain words that are used to have a specific meaning. Those words are marked like THIS (bold, boxed with gray highlight). When a word is marked like THIS, it has special meanings.",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.02",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "The terms MUST and MUST NOT mean something has to be followed exactly as written or serious consequences will happen.",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.03",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "The terms SHOULD and SHOULD NOT means something is considered to be the best option available and following it is highly recommended to get the best outcome.",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.04",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "The terms CAN and CANNOT means something is a possible option to be chosen and you should choose based on your preference and context.",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.05",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "The terms WILL and WILL NOT means this is the only outcome or result that can happen",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S02.06",
+      "source_page": "2",
+      "source_section": "Words you should know",
+      "original_wording": "The terms MAY and MAY NOT means strong recommendation for or against something or high possibility for a particular outcome",
+      "classification": "Definition / typography rule",
+      "actors": "All readers and policy authors",
+      "conditions_and_exceptions_context": "Special meanings depend on the source marking words bold, boxed and gray. Preserve custom meanings, not RFC meanings.",
+      "consequences_context": "MUST definition mentions serious consequences without defining a universal sanction.",
+      "proposed_owner": "BASE",
+      "cross_domain_dependencies": "All namespaces consume definitions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.01",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Teacher: Mr. Timothy Chang",
+      "classification": "Reference fact",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.02",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Classroom: 107",
+      "classification": "Reference fact",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.03",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Office Hour / Tutoring: Every day before school or by appointment (you MUST let me know in writing using the methods below)",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.04",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Contact Method (You MUST always start from the first option)",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.05",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Parent Square",
+      "classification": "Ordered contact option",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [
+        "S03.04"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.06",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Email (t.chang@lausd.net)",
+      "classification": "Ordered contact option",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [
+        "S03.04"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.07",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Schoology Message",
+      "classification": "Ordered contact option",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [
+        "S03.04"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S03.08",
+      "source_page": "2",
+      "source_section": "Quick Facts",
+      "original_wording": "Email (timothy.cs.chang@gmail.com)",
+      "classification": "Ordered contact option",
+      "actors": "Teacher; students/contacting parties (contact audience inferred)",
+      "conditions_and_exceptions_context": "Written notice for tutoring; contact list must start with first option. Escalation conditions between channels unspecified.",
+      "consequences_context": "None specified.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE scope; factual contacts remain reference data.",
+      "inherited_context_ids": [
+        "S03.04"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.01",
+      "source_page": "2",
+      "source_section": "Class Norms",
+      "original_wording": "To make sure we create an environment that is welcoming to everyone, you SHOULD follow these class norms at all times. If there is a conflict between the class norms and school rules, you MUST follow the school rule.",
+      "classification": "Marked-word candidates: SHOULD, MUST",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.02",
+      "source_page": "2",
+      "source_section": "Class Norms",
+      "original_wording": "Students SHOULD work persistently through challenges, especially when it is hard. When working in class, students:",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.03",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "SHOULD have total group engagement with no one left out.",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.04",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "MUST NOT work on unrelated tasks or use unneeded technologies.",
+      "classification": "Marked-word candidates: MUST NOT",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.05",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "SHOULD keep trying to improve their work.",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.06",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "Students SHOULD communicate productively by sharing ideas clearly, listening closely, asking questions, pushing for clarification, and explaining completely. When communicating in class, students:",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.07",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "SHOULD physically face and look at the speaker",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.06"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.08",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "SHOULD give undivided attention to the speaker",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.06"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.09",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "MUST have all relevant materials in front of them.",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.06"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.10",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "CAN use different methods of communication (text, model, gestures, etc.)",
+      "classification": "Marked-word candidates: CAN",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.06"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.11",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "Students SHOULD take academic risks by offering ideas before they are sure and encourage their peers to do the same. When participating in class, students:",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.12",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "CAN try something new",
+      "classification": "Marked-word candidates: CAN",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.13",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "MUST make sure group feels comfortable contributing",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S04.14",
+      "source_page": "3",
+      "source_section": "Class Norms",
+      "original_wording": "SHOULD encourage group to share ideas but MUST NOT force anyone to share.",
+      "classification": "Marked-word candidates: SHOULD, MUST NOT",
+      "actors": "Students; groups",
+      "conditions_and_exceptions_context": "Classroom work, communication and participation contexts; school rules prevail. Encouragement must not become forced sharing.",
+      "consequences_context": "None specified in this section.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE precedence; DEV consumes unrelated-technology boundary without duplicating it.",
+      "inherited_context_ids": [
+        "S04.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S05.01",
+      "source_page": "3",
+      "source_section": "Classwork and Assignment Policy",
+      "original_wording": "It is your responsibility make sure all class work, homework, quizzes, exams, projects, and any other assignments are completed and turned in on time. Incomplete work is treated the same as missing work. There WILL NOT be any exception to this policy unless required by accommodations.",
+      "classification": "Marked-word candidates: WILL NOT",
+      "actors": "Students; teacher as grader (inferred)",
+      "conditions_and_exceptions_context": "All assignment types; accommodations qualify the no-exception statement.",
+      "consequences_context": "Incomplete work is treated as missing.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE authority; external accommodations.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S06.01",
+      "source_page": "3",
+      "source_section": "Expectation when submitting work",
+      "original_wording": "When turning in work, you MUST follow all directions on how to submit your work. Work emailed or shared with me on Google Drive WILL NOT be accepted or graded unless my written instruction explicitly allowed you to submit it that way.",
+      "classification": "Marked-word candidates: MUST, WILL NOT",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Submission instructions apply; email/Drive accepted only if explicitly allowed in written instructions.",
+      "consequences_context": "Otherwise work is not accepted or graded.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; assignment-specific written instructions.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.01",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "Assignment is considered on-time when it is submitted on or before the deadline. All the platform we use in this class will label work submitted afterwards as late. Late work WILL NOT be graded unless:",
+      "classification": "Marked-word candidates: WILL NOT",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.02",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "You purchased a late work pass before the grading period is over",
+      "classification": "Exception to non-grading",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [
+        "S07.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.03",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "If you are granted extension in writing.",
+      "classification": "Exception to non-grading",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [
+        "S07.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.04",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "Some assignments MAY lock by the deadline. You WILL NOT be able use late work pass to turn in locked assignments unless you are granted extension in writing or an approved accommodation. Assignments that were past due beyond the grading period WILL be locked permanently.",
+      "classification": "Marked-word candidates: MAY, WILL NOT, WILL",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.05",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "Any work that is in-progress or unsubmitted WILL NOT be graded after the deadline. If the assignment is unlocked, late work policy WILL apply.",
+      "classification": "Marked-word candidates: WILL NOT, WILL",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S07.06",
+      "source_page": "3",
+      "source_section": "Late Work",
+      "original_wording": "Late, missing, unsubmitted, incomplete work WILL negatively impact your Work Habits grade.",
+      "classification": "Marked-word candidates: WILL",
+      "actors": "Students; teacher; submission platforms",
+      "conditions_and_exceptions_context": "Deadline and grading-period boundaries; purchased pass before period end or written extension; locked work additionally references written extension or approved accommodation.",
+      "consequences_context": "Non-grading, permanent locks beyond grading period, negative Work Habits impact.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ROU supplies pass usage; ATT supplies absence classification; external accommodations. Pass economics are not defined here.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S08.01",
+      "source_page": "4",
+      "source_section": "Attendance Policy",
+      "original_wording": "The single most important factor to your success is coming to class on-time, every day. Within each class period, we may cover a lot of concepts and gone through a few activities that cannot be done outside of class. You SHOULD try your very best to attend class every day and minimize your time outside of the classroom. Repeated unexcused absences and tardies WILL negatively impact your work habits grade.",
+      "classification": "Marked-word candidates: SHOULD, WILL",
+      "actors": "Students; teacher as grader (inferred)",
+      "conditions_and_exceptions_context": "Repeated unexcused absences and tardies trigger stated consequence; repeated is undefined.",
+      "consequences_context": "Negative work habits grade impact.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE; WORK boundary for grade consequences requires approval.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S09.01",
+      "source_page": "4",
+      "source_section": "Work assigned while you were absent",
+      "original_wording": "You are still held accountable to all the classwork and homework assigned while you were absent. You MUST turn in all assigned work by the due date unless you are granted extension or if you have purchased a late work pass.",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; teacher; Ms. Rodriguez",
+      "conditions_and_exceptions_context": "Accountability while absent; extension or purchased pass exceptions; excused absence cleared by named staff; contact within 5 days of returning. Type of day unspecified.",
+      "consequences_context": "No extension if 5-day contact period missed.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ATT owns absence/clearance classification; WORK proposed owner of extension eligibility and deadline; ROU pass usage. Compound paragraph needs a reviewed split.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S09.02",
+      "source_page": "4",
+      "source_section": "Work assigned while you were absent",
+      "original_wording": "To receive an extension, your absence MUST be an excused absence that has been cleared by Ms. Rodriguez for you to receive an extension. You MUST reach out to me within 5 days of returning to school to discuss your options to make up missed work. If you missed the 5-day period, you WILL NOT get an extension.",
+      "classification": "Marked-word candidates: MUST, WILL NOT",
+      "actors": "Students; teacher; Ms. Rodriguez",
+      "conditions_and_exceptions_context": "Accountability while absent; extension or purchased pass exceptions; excused absence cleared by named staff; contact within 5 days of returning. Type of day unspecified.",
+      "consequences_context": "No extension if 5-day contact period missed.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "ATT owns absence/clearance classification; WORK proposed owner of extension eligibility and deadline; ROU pass usage. Compound paragraph needs a reviewed split.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.01",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Some absences are considered as special circumstances. These absences are treated differently and will follow the rules written in this section.",
+      "classification": "Special-case introduction",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.02",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Special circumstances that WILL always count as excused absences:",
+      "classification": "Marked-word candidates: WILL",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.03",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "You went on a field trip that is specific for a class you are taking and is part of classwork (e.g. Channel Island for 9th grade biology).",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.04",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "You went on a grade-level field trip (e.g. Junior Class field trip)",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.05",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "You went on a field trip that is required for college admission (e.g. fly-in orientation) or internship (e.g. QuestBridge)",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.06",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Office summons labeled “At Once”",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.07",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Nurse visit (with valid return pass)",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.08",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Athletics",
+      "classification": "Always-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.09",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "These absences WILL NOT count as excused absences under any circumstances:",
+      "classification": "Marked-word candidates: WILL NOT",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.10",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "CAP field trips (e.g. Grammy Museum, Pantages, etc. that always end after school)",
+      "classification": "Never-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.09"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.11",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "College tours that are informational but not required",
+      "classification": "Never-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.09"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.12",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Field trips that are extracurricular (e.g. for clubs)",
+      "classification": "Never-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.09"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.13",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Office summons labeled “At Teacher’s Convenience”",
+      "classification": "Never-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.09"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.14",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Office visits without summons",
+      "classification": "Never-excused category",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.09"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.15",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "The following absences CAN count as excused absences if conditions are met:",
+      "classification": "Marked-word candidates: CAN",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.16",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "Leadership-related events. You MUST notify me in writing 2 days before and explain your role, how long you would be absent for, and why that is justified.",
+      "classification": "Conditionally-excused category with obligations",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.15"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S10.17",
+      "source_page": "4",
+      "source_section": "Special Circumstance",
+      "original_wording": "College Office visits. You MUST ask Ms. Villatoro to send me an email confirming that you need to work on college related tasks before you leave.",
+      "classification": "Conditionally-excused category with obligations",
+      "actors": "Students; teacher; Ms. Villatoro for college-office confirmation",
+      "conditions_and_exceptions_context": "Three list regimes: always excused, never excused, conditionally excused. Leadership requires written notice 2 days before plus role/duration/justification; college-office email before departure; nurse return pass.",
+      "consequences_context": "Attendance classifications; extension effect consumed by WORK, not newly granted here.",
+      "proposed_owner": "ATT",
+      "cross_domain_dependencies": "BASE higher authority; WORK extension eligibility; ROU departure procedures.",
+      "inherited_context_ids": [
+        "S10.15"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S11.01",
+      "source_page": "5",
+      "source_section": "Out-of-Classroom Policy",
+      "original_wording": "Students SHOULD minimize the number of times they leave the classroom and the amount of time spent outside the classroom for academic and safety reasons. During an emergency, it is much more difficult to account for students who left the classroom. Additionally, students who left the classroom will lose out on instructional time. Therefore, students are expected to follow these expectations at all times. Excessive out-of-classroom behavior WILL lower your schoolwide grade.",
+      "classification": "Marked-word candidates: SHOULD, WILL",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Time and frequency outside classroom; explicit permission. Excessive is undefined.",
+      "consequences_context": "Lower schoolwide grade; immediate office referral for leaving without permission.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE; schoolwide grade definition external/unresolved.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S11.02",
+      "source_page": "5",
+      "source_section": "Out-of-Classroom Policy",
+      "original_wording": "Leaving the classroom without permission is a serious offense and WILL result in immediate office referral",
+      "classification": "Marked-word candidates: WILL",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Time and frequency outside classroom; explicit permission. Excessive is undefined.",
+      "consequences_context": "Lower schoolwide grade; immediate office referral for leaving without permission.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE; schoolwide grade definition external/unresolved.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.01",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "You MUST NOT leave the classroom during the block for any reason except for reasons listed below and only after I have given you permission explicitly.",
+      "classification": "Marked-word candidates: MUST NOT",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.02",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Restroom, lockers, office, water break",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.03",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Emergency drills (earthquake, fire, lockdown)",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.04",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Rapid relocation due to imminent threat",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.05",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Schoolwide events",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.06",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Parent pick-up",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.07",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Office escort",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S12.08",
+      "source_page": "5",
+      "source_section": "General Expectations",
+      "original_wording": "Breakfast in the Classroom",
+      "classification": "Listed departure reason; permission still required by source",
+      "actors": "Students; teacher",
+      "conditions_and_exceptions_context": "Only listed reasons and explicit permission. List includes emergency drills and imminent-threat relocation; no textual permission exception supplied.",
+      "consequences_context": "Read with out-of-classroom referral paragraph; no new separate sanction.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE and school emergency procedures (unverified).",
+      "inherited_context_ids": [
+        "S12.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S13.01",
+      "source_page": "5",
+      "source_section": "Hall Pass",
+      "original_wording": "You MUST carry the hall pass with you when you leave the classroom and return it back to me when you come back. You SHOULD NOT hand the hall pass to another student unless I explicitly gave you the direction to do so. Only one student MAY leave the classroom at a time with the hall pass. I WILL NOT issue any hall pass within 15 minutes after class starts and 15 minutes before class ends.",
+      "classification": "Marked-word candidates: MUST, SHOULD NOT, MAY, WILL NOT",
+      "actors": "Students; teacher; students on restricted passes",
+      "conditions_and_exceptions_context": "Carry/return; no transfer unless teacher directs; one-student MAY wording; 15 minutes at each end; restricted passes without exceptions; school policies constrain class/CTH counts.",
+      "consequences_context": "Teacher will not issue passes within stated windows; no additional sanction stated.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE; school pass restrictions. CTH is a subordinate operational interface, not policy authority.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S13.02",
+      "source_page": "5",
+      "source_section": "Hall Pass",
+      "original_wording": "Students on restricted passes (one pass, escort-only pass) MUST adhere to the terms of those passes without exceptions. The number of hall passes granted by this class or Classroom Token Hub MUST NOT override existing school policies.",
+      "classification": "Unboxed MUST / MUST NOT; recent maintainer-confirmed addition",
+      "actors": "Students; teacher; students on restricted passes",
+      "conditions_and_exceptions_context": "Carry/return; no transfer unless teacher directs; one-student MAY wording; 15 minutes at each end; restricted passes without exceptions; school policies constrain class/CTH counts.",
+      "consequences_context": "Teacher will not issue passes within stated windows; no additional sanction stated.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "BASE; school pass restrictions. CTH is a subordinate operational interface, not policy authority.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S14.01",
+      "source_page": "5",
+      "source_section": "Classroom Hopping",
+      "original_wording": "You MAY NOT asked to go to another teacher’s class unless the teacher made the request in writing along with an explanation to why you must go to their class at that moment. I reserve the right to deny the request and that decision will be final.",
+      "classification": "Marked-word candidates: MAY NOT",
+      "actors": "Student; requesting teacher; Mr. Chang",
+      "conditions_and_exceptions_context": "Written teacher request with immediate justification; teacher may deny finally; any missing assignment triggers automatic denial.",
+      "consequences_context": "Request denied automatically for missing work.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "WORK supplies missing-assignment status; BASE authority.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S14.02",
+      "source_page": "5",
+      "source_section": "Classroom Hopping",
+      "original_wording": "Please note that if you have any missing assignment, your request WILL be denied automatically.",
+      "classification": "Marked-word candidates: WILL",
+      "actors": "Student; requesting teacher; Mr. Chang",
+      "conditions_and_exceptions_context": "Written teacher request with immediate justification; teacher may deny finally; any missing assignment triggers automatic denial.",
+      "consequences_context": "Request denied automatically for missing work.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "WORK supplies missing-assignment status; BASE authority.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S15.01",
+      "source_page": "5",
+      "source_section": "Non-Essential Requests",
+      "original_wording": "Non-essential requests are hall passes for restroom, lockers, office (without summons), water break, and other non-official, non-emergency reasons. Each student WILL receive 10 non-essential requests at the beginning of each semester. You CAN purchase more from the class store.",
+      "classification": "Marked-word candidates: WILL, CAN",
+      "actors": "Students; Mr. Chang; school office",
+      "conditions_and_exceptions_context": "Non-official/non-emergency requests defined; 10 per semester; class-store purchase; emergency restroom route via office.",
+      "consequences_context": "Allocation and office-pass route; no new sanction stated.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "School rules; class store/CTH mechanics not specified; BASE.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S15.02",
+      "source_page": "5",
+      "source_section": "Non-Essential Requests",
+      "original_wording": "Libra Academy policy stated that students SHOULD use the restroom during passing period, lunch, before school, and after school. If you need to use the restroom due to an emergency, Mr. Chang CAN provide you with a hall pass to go to the office. The office will give you the official hall pass for the restrooms.",
+      "classification": "Marked-word candidates: SHOULD, CAN",
+      "actors": "Students; Mr. Chang; school office",
+      "conditions_and_exceptions_context": "Non-official/non-emergency requests defined; 10 per semester; class-store purchase; emergency restroom route via office.",
+      "consequences_context": "Allocation and office-pass route; no new sanction stated.",
+      "proposed_owner": "ROU",
+      "cross_domain_dependencies": "School rules; class store/CTH mechanics not specified; BASE.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.01",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Artificial Intelligence (AI) tools such as ChatGPT, Copilot, Claude, Gemini, Meta AI, etc. are useful tools in learning. However, it should not replace your own thinking. AI tools do not “understand” but instead create sentences using words that “makes sense”. This means you will have to be one checking for errors and know how to properly prompt and train an AI. If you know less than the AI tool, you SHOULD NOT be using it.",
+      "classification": "Marked-word candidates: SHOULD NOT",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.02",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students MUST follow these rules regarding AI tools:",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.03",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students CAN use AI tools in this class for classwork, homework, and projects",
+      "classification": "Marked-word candidates: CAN",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.04",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students MUST NOT use AI tool in this class for quizzes, exams, and transfer tasks.",
+      "classification": "Marked-word candidates: MUST NOT",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.05",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students MUST NOT use AI tools for anything assigned by the school, district, or the state unless explicitly allowed, in writing, by them.",
+      "classification": "Marked-word candidates: MUST NOT",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.06",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students MUST be fully responsible for the content generated by AI if used, even partially, in any work for this class.",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.07",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students MUST self-report their AI use if any part of the assignment contains AI-generated materials. Students MUST clearly mark sections that include AI-generated work.",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.08",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Any part of student work containing AI-generated work WILL NOT contribute to the assignment score. If the remaining parts do not provide enough evidence of learning, the student WILL receive a 0 for lack of evidence.",
+      "classification": "Marked-word candidates: WILL NOT, WILL",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.09",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "Students WILL receive a zero and a “1” on the schoolwide grade if AI-generated material is detected but not self-reported. Students MUST have evidence to prove their work is original to recover their grade.",
+      "classification": "Marked-word candidates: WILL, MUST",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [
+        "S16.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S16.10",
+      "source_page": "6",
+      "source_section": "Artificial Intelligence (AI) Policy",
+      "original_wording": "As a general tip, it is always safer to do the work on your own when you learn something new instead of relying on AI tools.",
+      "classification": "Learning advice",
+      "actors": "Students; school/district/state as permission authority",
+      "conditions_and_exceptions_context": "Task-type restrictions; written external permission; responsibility even for partial use; disclosure and marking; insufficient remaining evidence; detection without disclosure; evidence of originality for recovery.",
+      "consequences_context": "AI portions do not score; insufficient evidence gives 0; undisclosed detected AI gives zero and schoolwide 1; recovery depends on evidence.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "BASE; DEV governs devices, not academic permission; REC evidence procedures proposed only.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.01",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "All students are expected to turn in work that are fully their own. If outside sources are used in any form, they MUST be properly attributed. This includes paraphrasing and/or summarizing from any source that’s not your own. You are not expected to use specific citation format as long as you include the following information:",
+      "classification": "Marked-word candidates: MUST",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.02",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "Where: Where did you get the information from?",
+      "classification": "Required attribution element",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [
+        "S17.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.03",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "Who: Who created the information that you referenced?",
+      "classification": "Required attribution element",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [
+        "S17.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.04",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "When: When was the information created?",
+      "classification": "Required attribution element",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [
+        "S17.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.05",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "All work in this class is considered to be individual unless I explicitly allowed group work in writing. Copying (including summarizing and paraphrasing) is not allowed and you WILL receive a 0 for copying. In addition, the student whose work is being copied WILL also receive a 0.",
+      "classification": "Marked-word candidates: WILL",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S17.06",
+      "source_page": "6",
+      "source_section": "Academic Integrity Policy",
+      "original_wording": "Using AI in assignments without attribution is a violation of academic integrity policy.",
+      "classification": "Integrity violation definition",
+      "actors": "Students including student whose work is copied; teacher",
+      "conditions_and_exceptions_context": "Outside-source attribution includes paraphrase/summary; no particular format if Where/Who/When supplied; individual work unless group work explicitly permitted in writing.",
+      "consequences_context": "Zero for copying and for student whose work is copied; unattributed AI violates integrity policy.",
+      "proposed_owner": "WORK",
+      "cross_domain_dependencies": "AI policy in WORK; COM collaboration; REC would handle records only if separately established.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.01",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Classroom computers are provided for your convenience and learning. You MUST treat all classroom technologies with care. You MUST NOT engage in any behavior that can damage classroom technologies. Violation of this policy WILL lead to loss of technology use privilege and office referral.",
+      "classification": "Marked-word candidates: MUST, MUST NOT, WILL",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.02",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "When using technologies, you SHOULD:",
+      "classification": "Marked-word candidates: SHOULD",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.03",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Hold all technology by the base or strongest structure of the device",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.04",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Keep work area free of liquids or powders",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.05",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Keep technology clean",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.06",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Return technology when done using",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.07",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Plug in all laptops to charge",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.08",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Never insert any foreign objects into any parts of the technology",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.09",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Report any damage immediately",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.02"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.10",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Official LAUSD policy prohibits the use of district technologies for anything that is not school-related. You are expected to use classroom laptops and other technologies only for class related activities. You MUST NOT install software, browser extensions, and scripts unless the written instructions explicitly tell you to do so. You SHOULD NOT charge personal devices using classroom laptops or outlets.",
+      "classification": "Marked-word candidates: MUST NOT, SHOULD NOT",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.11",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "You MUST keep your personal account safe from unauthorized access. You SHOULD keep these in mind at all times:",
+      "classification": "Marked-word candidates: MUST, SHOULD",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.12",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Log out of all accounts at the end of each class period",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.13",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Use strong passwords with multi-factor authentication",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.14",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Never reuse the same password",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.15",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Keep personal information private",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.16",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Never save your password on the classroom computer",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.17",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "Never share your password with anyone",
+      "classification": "Recommendation inherited from SHOULD lead-in",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [
+        "S18.11"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.18",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "You are responsible for any actions coming from your account, including unauthorized ones such as someone using your account to send threatening emails.",
+      "classification": "Plain-language account responsibility",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S18.19",
+      "source_page": "7",
+      "source_section": "Responsible Technology Use Policy",
+      "original_wording": "UNDER CALIFORNIA PENAL CODE SECTION 502, IT IS A CRIME TO ACCESS TO SOMEONE’S COMPUTER SYSTEM OR ACCOUNTS WITHOUT THEIR PERMISSION. SUCH ACTION CAN BE CHARGED AS AN INFRACTION, MISDEMEANOR, OR FELONY DEPENDING ON THE SEVERITY.",
+      "classification": "External legal assertion; unverified",
+      "actors": "Students/device users; teacher as enforcing actor (inferred)",
+      "conditions_and_exceptions_context": "Care; SHOULD list governs subordinate imperatives including Never; installation exception only explicit written instructions; account responsibility includes unauthorized activity.",
+      "consequences_context": "Loss of technology privilege and office referral for stated misuse; legal box is an external claim, not verified legal guidance.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; WORK academic tasks; external LAUSD/California claims unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S19.01",
+      "source_page": "7",
+      "source_section": "Open and Welcoming Learning Environment Policy",
+      "original_wording": "To create and maintain an open and welcoming learning environment for everyone, any action or speech that is discriminatory, derogatory, and/or otherwise hurtful WILL NOT be tolerated at any time. This includes the use of slurs in any context, even if it was not used in a derogatory way.",
+      "classification": "Marked-word candidates: WILL NOT",
+      "actors": "Students/classroom participants; LAUSD reporting office",
+      "conditions_and_exceptions_context": "Slurs included regardless of derogatory use; discussion must not interfere with instruction; civility despite disagreement. Legal scope/reporting claims remain external references.",
+      "consequences_context": "Intolerance statement without specific classroom sanction; constitutional assertion not adjudicated.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE; external civil-rights policy and reporting channel unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S19.02",
+      "source_page": "7",
+      "source_section": "Open and Welcoming Learning Environment Policy",
+      "original_wording": "Science was built on the spirit of challenging ideas. You SHOULD engage in civil and provocative arguments and discussions about current events and state your opinions as long as it does not interfere with classroom instructions. However, any action or speech that could disrupt classroom learning environment or cause unrest MAY NOT protected by the Constitution. You are not expected to accept every point of view, but you MUST remain civil and respectful to others even if you disagree with them.",
+      "classification": "Marked-word candidates: SHOULD, MAY NOT, MUST",
+      "actors": "Students/classroom participants; LAUSD reporting office",
+      "conditions_and_exceptions_context": "Slurs included regardless of derogatory use; discussion must not interfere with instruction; civility despite disagreement. Legal scope/reporting claims remain external references.",
+      "consequences_context": "Intolerance statement without specific classroom sanction; constitutional assertion not adjudicated.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE; external civil-rights policy and reporting channel unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S19.03",
+      "source_page": "8",
+      "source_section": "Open and Welcoming Learning Environment Policy",
+      "original_wording": "Federal laws and LAUSD policy prohibit discrimination on the basis of actual or perceived sexual orientation, gender, or sex (including gender identity, gender expression, pregnancy, childbirth, breastfeeding, and pregnancy-related medical conditions), race or ethnicity, ethnic group identification, ancestry, nationality, national origin, religion, color, mental or physical disability, age, immigration status, or on the basis of a person's association with a person or group with one or more of these actual or perceived characteristics, or any other basis protected by federal, state or local law, ordinance, or regulation in any program or activity it conducts. You can report instance of discrimination to LAUSD Office of Student Civil Rights (https://www.lausd.org/Page/3494)",
+      "classification": "External civil-rights assertion and reporting reference; unverified",
+      "actors": "Students/classroom participants; LAUSD reporting office",
+      "conditions_and_exceptions_context": "Slurs included regardless of derogatory use; discussion must not interfere with instruction; civility despite disagreement. Legal scope/reporting claims remain external references.",
+      "consequences_context": "Intolerance statement without specific classroom sanction; constitutional assertion not adjudicated.",
+      "proposed_owner": "COM",
+      "cross_domain_dependencies": "BASE; external civil-rights policy and reporting channel unverified.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.01",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Personal electronic devices are devices not related to classroom learning and brought to school by students. These includes, but not limited to:",
+      "classification": "Device definition and non-exhaustive list introduction",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.02",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Cell phone",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.03",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Headphones, earbuds, earphone",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.04",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Smart watches",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.05",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Personal laptops",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.06",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Gaming devices",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.07",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Tablets",
+      "classification": "Device example",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [
+        "S20.01"
+      ],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.08",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "During instructional time, students MUST turn off all personal electronic devices and store them securely away from the work area. Devices that are seen WILL be confiscated immediately and MAY NOT be returned unless picked up by parents or guardians.",
+      "classification": "Marked-word candidates: MUST, WILL, MAY NOT",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    },
+    {
+      "id": "S20.09",
+      "source_page": "8",
+      "source_section": "Personal Electronic Devices Policy",
+      "original_wording": "Official LAUSD policy and California State Law prohibits students use of personal cell phone devices during school hours. School hours at Libra Academy are from 8:30 AM to 3:40 PM (or 2:20 PM on short days). Your personal cell phone MUST be stored away in your personal Yondr pouches. Devices that are found during school hours WILL be confiscated on sight. Students caught with decoy phones WILL face more serious consequences.",
+      "classification": "Marked-word candidates: MUST, WILL",
+      "actors": "Students; teacher as confiscator (inferred); parents/guardians",
+      "conditions_and_exceptions_context": "Device examples are non-exhaustive; instructional-time storage; school hours 8:30–3:40 or 2:20 short days; Yondr storage; parent pickup language uses custom MAY NOT.",
+      "consequences_context": "Immediate/on-sight confiscation; possible withholding pending pickup; unspecified more serious consequences for decoy phones.",
+      "proposed_owner": "DEV",
+      "cross_domain_dependencies": "BASE; external school/district/state claims unverified; WORK permission to use tools does not establish device exemption.",
+      "inherited_context_ids": [],
+      "ownership_status": "proposal"
+    }
+  ]
+}
